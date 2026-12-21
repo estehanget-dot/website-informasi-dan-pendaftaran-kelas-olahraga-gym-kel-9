@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadwal - GYMZONE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="logo">GYM<span>ZONE</span><b>.</b></header>
+
+        <section class="login-section">
+            <p class="subtitle">PLAN YOUR WORKOUT</p>
+            <h1>PICK YOUR <span>TIME.</span></h1>
+            <p class="description">Cari waktu yang paling pas buat kamu. Jangan sampai semangat latihannya hilang!</p>
+
+            <form action="pendaftaran.html" method="GET">
+                <label>Hari latihan</label>
+                <select name="hari" required>
+                    <option value="">Pilih hari</option>
+                    <option>Senin</option>
+                    <option>Selasa</option>
+                    <option>Rabu</option>
+                    <option>Kamis</option>
+                    <option>Jumat</option>
+                    <option>Sabtu</option>
+                    <option>Minggu</option>
+                </select>
+
+                <label>Jam latihan</label>
+                <select name="jam" required>
+                    <option value="">Pilih jam</option>
+                    <option>08.00 - 09.00</option>
+                    <option>10.00 - 11.00</option>
+                    <option>13.00 - 14.00</option>
+                    <option>16.00 - 17.00</option>
+                    <option>19.00 - 20.00</option>
+                </select>
+
+                <button type="submit" class="login-button">PILIH JADWAL →</button>
+            </form>
+
+            <a href="kelas.html" class="back-link">← Kembali ke pilihan kelas</a>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

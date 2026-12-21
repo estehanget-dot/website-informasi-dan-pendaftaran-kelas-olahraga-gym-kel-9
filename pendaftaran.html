@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran - GYMZONE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="logo">GYM<span>ZONE</span><b>.</b></header>
+
+        <section class="login-section">
+            <p class="subtitle">ONE STEP CLOSER</p>
+            <h1>LET'S <span>GET STARTED.</span></h1>
+            <p class="description">Lengkapi data kamu untuk mengajukan pendaftaran kelas gym.</p>
+
+            <form id="registerForm">
+                <label>Nama lengkap</label>
+                <input type="text" id="nama" placeholder="Nama lengkap" required>
+
+                <label>Nomor HP</label>
+                <input type="tel" id="nomor" placeholder="08xxxxxxxxxx" required>
+
+                <label>Pilihan kelas</label>
+                <select id="kelas" required>
+                    <option value="">Pilih kelas</option>
+                    <option>Fitness</option>
+                    <option>Zumba</option>
+                    <option>Yoga</option>
+                    <option>Cardio</option>
+                    <option>Strength Training</option>
+                </select>
+
+                <label>Catatan (opsional)</label>
+                <textarea placeholder="Ada yang ingin disampaikan?"></textarea>
+
+                <button type="submit" class="login-button">KIRIM PENDAFTARAN →</button>
+            </form>
+
+            <a href="jadwal.html" class="back-link">← Kembali ke jadwal</a>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

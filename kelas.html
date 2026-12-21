@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pilih Kelas - GYMZONE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="logo">GYM<span>ZONE</span><b>.</b></header>
+
+        <section class="login-section">
+            <p class="subtitle">FIND YOUR TRAINING</p>
+            <h1>CHOOSE YOUR <span>CLASS.</span></h1>
+            <p class="description">Mau latihan yang seperti apa? Pilih kelas yang paling cocok buat kamu.</p>
+
+            <form action="pendaftaran.html" method="GET">
+                <label>Pilih kelas olahraga</label>
+                <select name="kelas" required>
+                    <option value="">-- Pilih kelas --</option>
+                    <option value="Fitness">Fitness</option>
+                    <option value="Zumba">Zumba</option>
+                    <option value="Yoga">Yoga</option>
+                    <option value="Cardio">Cardio</option>
+                    <option value="Strength Training">Strength Training</option>
+                </select>
+
+                <button type="submit" class="login-button">LANJUTKAN →</button>
+            </form>
+
+            <a href="index.html" class="back-link">← Kembali</a>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
